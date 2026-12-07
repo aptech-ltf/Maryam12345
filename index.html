@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<style>
+    div{
+        background-color: lightsalmon;
+        width: 300px;
+        height: 200px;
+        border: 2px solid black;
+        color: white;
+        text-align: center;
+        font-size: 20px;
+        position: relative;
+        padding: 30px;
+    }
+</style>
+<body>
+    <h1>Animate website</h1>
+    <button>Show home</button>
+    <p> click the above button to animate below box</p>
+    <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla perspiciatis eum accusantium nam repudiandae? Hic exercitationem non incidunt eaque libero quis aperiam impedit asperiores odit, eos dolor deleniti cum rem?
+    </div>
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                $("div").animate({
+                    left:"300px",
+                    opacity:"0.3",
+                })
+            })
+        })
+    </script>
+</body>
+</html>

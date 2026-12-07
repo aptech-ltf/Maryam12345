@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<style>
+    .ancestor *{
+        display: block;
+        border: 2px solid black;
+        font-size: 20px;
+        padding: 10px;
+        margin: 10px;
+    }
+    span{
+        background-color: burlywood;
+        color: black;
+    }
+</style>
+
+<body>
+
+    <h1>Jquery</h1>
+    <div class="ancestor">
+        <div style="width: 600px;">Greate Grandparent
+            <ul>
+                Grandparent
+                <li>parent
+                    <span>span</span>
+                    <span>span</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <script>
+        $(document).ready(function () {
+            $("span").parent().css({
+                "background-color": "coral",
+                "color": "black",
+                "border": "2px solid green"
+
+
+            })
+             $("li").parent().css({
+                "background-color": "yellow",
+                "color": "black",
+                "border": "2px solid black"
+
+
+            })
+             $("ul").parent().css({
+                "background-color": "indianred",
+                "color": "white",
+                "border": "2px solid black"
+
+
+            })
+        })
+    </script>
+</body>
+
+</html>
